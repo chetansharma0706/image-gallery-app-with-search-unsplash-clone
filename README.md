@@ -7,7 +7,7 @@ Supports **Grid**, **Masonry**, and **Justified** layout styles with real-time s
 
 ## 📸 Screenshot
 
-![Image Gallery Screenshot](./assets/screenshot.png)
+![Image Gallery Screenshot](./src/assets/screenshot.png)
 
 > Add your screenshot inside `assets/` folder named `screenshot.png`.
 
